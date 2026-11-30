@@ -22,3 +22,5 @@ Next.js 16 (App Router) · Tailwind v4 · GSAP + ScrollTrigger · Lenis · self-
 
 ## Deploy
 Push to GitHub and import into Vercel. No env vars needed.
+
+*Personal Project*
